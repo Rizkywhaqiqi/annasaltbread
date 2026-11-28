@@ -1,0 +1,57 @@
+.video-hero {
+  min-height: min(820px, 92svh);
+  min-height: clamp(620px, 86svh, 900px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #30271f url('/images/ana-home-hero-poster.webp') center / cover;
+  color: #fff;
+}
+.hero-background-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.video-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0008, #0005 50%, #000b);
+  z-index: -1;
+}
+.video-hero .brand-heading { width: 100%; margin-block: auto; padding-block: 60px; }
+.video-hero .hero-brand-tagline { color: #fff; }
+.video-hero .hero-edition,
+.video-hero .brand-hero-bottom .hero-bottom-note,
+.video-hero .brand-actions .text-link { color: #fff; }
+.video-hero .brand-actions .text-link { border-color: #ffffff80; }
+.video-hero .button.dark { background: #fef3ea; color: #171410; border-color: #fef3ea; }
+.hero-video-toggle {
+  position: absolute;
+  right: 5%;
+  top: 25px;
+  z-index: 7;
+  padding: 8px 12px;
+  border: 1px solid #ffffff80;
+  border-radius: 30px;
+  background: #0005;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.hero-video-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.menu-hero .catalog-intro { padding: 30px 0 0; z-index: 3; }
+.menu-hero .brand-stage { margin-top: 12px; }
+@media (max-width: 720px) {
+  .video-hero { min-height: 680px; min-height: max(620px, 84svh); }
+  .video-hero .brand-heading { padding-block: 65px; }
+  .video-hero .brand-hero-bottom { align-items: flex-start; gap: 22px; padding-bottom: 30px; }
+  .video-hero .brand-actions { flex-wrap: wrap; }
+  .hero-video-toggle { top: 20px; }
+  .menu-hero .catalog-intro { padding-top: 25px; }
+  .menu-hero .catalog-intro h1 { font-size: clamp(44px, 11vw, 70px); }
+}

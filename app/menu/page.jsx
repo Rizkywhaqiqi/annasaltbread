@@ -6,7 +6,7 @@ import {
   BRAND_TAGLINE,
 } from "@/lib/brand-copy";
 import DrinksMenu from "@/components/drinks-menu";
-import BrandFlower from "@/components/brand-flower";
+import Hero from "@/components/hero";
 import "./menu.css";
 export const metadata = {
   title: "Menu — Ana Salt Bread",
@@ -16,8 +16,8 @@ export const metadata = {
 export default function Page() {
   return (
     <div className="ana-catalog">
+      <Hero variant="menu">
       <header className="catalog-intro">
-        <BrandFlower />
         <h1>Menu Ana</h1>
         <p>Salt bread, kopi, dan minuman.</p>
         <p className="catalog-tagline">
@@ -25,6 +25,7 @@ export default function Page() {
         </p>
         <MenuCategoryNav />
       </header>
+      </Hero>
       <MenuProducts />
       <DrinksMenu />
       <section className="catalog-values" aria-label="Nilai brand Ana">

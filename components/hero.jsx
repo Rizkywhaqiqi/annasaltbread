@@ -6,7 +6,10 @@ import Link from "next/link";
 import { useRef, useEffect } from "react";
 import { Arrow } from "@/components/icons";
 import BrandFlower from "@/components/brand-flower";
-export default function Hero() {
+import HeroVideo from "@/components/hero-video";
+import "./hero.css";
+export default function Hero({ variant = "home", children }) {
+  const isMenu = variant === "menu";
   const scene = useRef(null);
   const frame = useRef(0);
   useEffect(() => {
@@ -50,11 +53,13 @@ export default function Hero() {
   }
   return (
     <section
-      className="brand-hero"
+      className={`brand-hero ${isMenu ? "menu-hero" : "video-hero"}`}
       ref={scene}
       onPointerMove={move}
       onPointerLeave={reset}
     >
+      {!isMenu && <HeroVideo />}
+      {!isMenu && <>
       <div className="brand-top">
         <span className="hero-edition" aria-hidden="true">THE LITTLE JOY OF EVERY DAY · ANA</span>
       </div>
@@ -62,7 +67,7 @@ export default function Hero() {
         <h1>
           <span className="hero-brand-lockup">
             <Image
-              src="/graphics/ana-wordmark.svg"
+              src="/graphics/ana-wordmark-white.svg"
               alt="Ana Salt Bread"
               width={1330}
               height={556}
@@ -76,7 +81,9 @@ export default function Hero() {
           <span>Crisp.</span> <span>Buttery.</span> <span>Elevated.</span>
         </em>
       </div>
-      <div className="brand-stage">
+      </>}
+      {isMenu && children}
+      {isMenu && <div className="brand-stage">
         <span className="brand-outline" aria-hidden="true">
           ANA SALT BREAD
         </span>
@@ -88,7 +95,7 @@ export default function Hero() {
           >
             <Link
               className="brand-bread bread-savory"
-              href="/menu"
+              href="/menu#menu-best-sellers"
               aria-label="Lihat salt bread gurih"
             >
               <Image
@@ -110,7 +117,7 @@ export default function Hero() {
           >
             <Link
               className="brand-bread bread-cream"
-              href="/menu"
+              href="/menu#menu-best-sellers"
               aria-label="Lihat salt bread isian krim"
             >
               <Image
@@ -133,7 +140,7 @@ export default function Hero() {
           >
             <Link
               className="brand-bread bread-chocolate"
-              href="/menu"
+              href="/menu#menu-best-sellers"
               aria-label="Lihat salt bread cokelat"
             >
               <Image
@@ -149,7 +156,8 @@ export default function Hero() {
         </div>
         <BrandFlower className="stage-flower" />
       </div>
-      <div className="brand-hero-bottom">
+      }
+      {!isMenu && <div className="brand-hero-bottom">
         <p className="hero-bottom-note">Everyday moments.<br />A little better with Ana.</p>
         <div className="brand-actions">
           <Link href="/menu" className="button dark">
@@ -164,7 +172,7 @@ export default function Hero() {
             Pesan sekarang <Arrow />
           </a>
         </div>
-      </div>
+      </div>}
     </section>
   );
 }
