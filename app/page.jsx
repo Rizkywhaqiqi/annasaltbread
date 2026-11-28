@@ -1,6 +1,6 @@
 import "./home.css";
 import { BRAND, DEFAULT_OUTLET, OUTLETS } from "@/lib/content";
-import SectionBread from "@/components/section-bread";
+import Image from "next/image";
 import BreadCutout from "@/components/bread-cutout";
 import OutletMap from "@/components/outlet-map";
 import InstagramGallery from "@/components/instagram-gallery";
@@ -52,25 +52,27 @@ export default function Page() {
           <BrandFlower className="editorial-flower" />
         </div>
       </section>
-      <section className="brand-about section">
-        <span className="eyebrow">TENTANG ANA</span>
-        <div data-reveal>
-          <h2 className="home-about-title home-display-title">
-            <span>Roti hangat.</span>
-            <span className="home-display-accent">Momen kecil.</span>
-          </h2>
-          <div className="brand-about-copy">
-            <p>Ana dibuat dengan perhatian pada bahan dan proses panggang. Salt bread yang renyah dan buttery, mudah dibawa pulang untuk menemani momen kecilmu.</p>
-            <Link href="/tentang" className="text-link">
-              Cerita Ana
-            </Link>
+      <section className="home-story" aria-labelledby="home-story-title">
+        <figure className="home-story-photo">
+          <Image
+            src="/images/ana-assortment.webp"
+            alt="Pilihan Ana Saltbread dengan topping cokelat, pistachio, keju, dan abon di atas nampan kayu"
+            width={1100}
+            height={1375}
+            sizes="(max-width: 760px) 100vw, 48vw"
+          />
+          <figcaption>Ana Saltbread</figcaption>
+        </figure>
+        <div className="home-story-copy" data-reveal>
+          <span className="eyebrow">TENTANG ANA SALTBREAD</span>
+          <h2 id="home-story-title">Roti hangat.<br /><em>Momen kecil.</em></h2>
+          <p>Ana dibuat dengan perhatian pada bahan dan proses panggang. Renyah di luar, lembut di dalam, dengan rasa mentega yang menemani momen kecilmu.</p>
+          <div className="home-story-details" aria-label="Karakter saltbread Ana">
+            <span>Crispy Outside</span>
+            <span>Buttery Inside</span>
           </div>
+          <Link href="/tentang" className="button dark">Cerita Ana</Link>
         </div>
-        <SectionBread
-          variant="chocolate"
-          side="left"
-          className="about-section-bread"
-        />
       </section>
       <section className="profile-menu section brand-menu">
         <BrandFlower className="menu-flower" />
