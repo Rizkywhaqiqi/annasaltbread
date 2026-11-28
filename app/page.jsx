@@ -9,7 +9,6 @@ import Hero from "@/components/hero";
 import CustomerReviews from "@/components/customer-reviews";
 import EditorialVideo from "@/components/editorial-video";
 import BrandFlower from "@/components/brand-flower";
-import { Arrow } from "@/components/icons";
 import { ProductGrid } from "@/components/products";
 export const metadata = {
   title: "Ana Salt Bread — Menu dan lokasi outlet",
@@ -48,7 +47,7 @@ export default function Page() {
           </h2>
           <p className="home-editorial-description">Hari boleh sibuk. Nikmati sejenak roti yang renyah di luar, lembut di dalam, dan kaya rasa mentega.</p>
           <Link href="/menu" className="button dark">
-            Jelajahi menu <Arrow />
+            Jelajahi menu
           </Link>
           <BrandFlower className="editorial-flower" />
         </div>
@@ -63,7 +62,7 @@ export default function Page() {
           <div className="brand-about-copy">
             <p>Ana dibuat dengan perhatian pada bahan dan proses panggang. Salt bread yang renyah dan buttery, mudah dibawa pulang untuk menemani momen kecilmu.</p>
             <Link href="/tentang" className="text-link">
-              Cerita Ana <Arrow />
+              Cerita Ana
             </Link>
           </div>
         </div>
@@ -81,7 +80,7 @@ export default function Page() {
             <h2 className="home-menu-title home-display-title"><span>Pilih rasa</span><span className="home-display-accent">favoritmu.</span></h2>
           </div>
           <Link href="/menu" className="text-link">
-            Lihat semua menu <Arrow />
+            Lihat semua menu
           </Link>
         </div>
         <ProductGrid />

@@ -163,7 +163,7 @@ em {
   padding: 13px 22px;
   min-height: 46px;
   border: 1px solid var(--ink);
-  border-radius: 3px;
+  border-radius: 999px;
   transition:
     background 0.2s,
     color 0.2s;
@@ -408,11 +408,6 @@ em {
   white-space: nowrap;
   pointer-events: none;
 }
-.best-seller-badge::before {
-  content: "★";
-  font-size: 9px;
-  letter-spacing: 0;
-}
 .product-card[data-best-seller] .product-caption > .tiny {
   color: #000000;
   font-weight: 700;
@@ -548,7 +543,7 @@ em {
 .filters button {
   background: transparent;
   border: 1px solid var(--line);
-  border-radius: 3px;
+  border-radius: 999px;
   font-size: 12px;
   padding: 10px 24px;
 }

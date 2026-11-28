@@ -1,5 +1,4 @@
 "use client";
-import { Arrow } from "@/components/icons";
 import { useEffect, useRef, useState } from "react";
 import BreadCutout from "@/components/bread-cutout";
 import { PRODUCT_PHOTO_IDS, PRODUCT_SECOND_PHOTO_IDS, productPhotoUrl } from "@/lib/product-photos";
@@ -97,7 +96,7 @@ function Products({ items, cutouts = false, catalog = false, categoryAnchors = f
                 {BEST_SELLERS.includes(p.id) && (
                   <span className="best-seller-badge">Best seller</span>
                 )}
-                {catalog && <span className="menu-photo-hint" aria-hidden="true">Lihat detail →</span>}
+                {catalog && <span className="menu-photo-hint" aria-hidden="true">Lihat detail</span>}
                 {catalog && <span className="menu-photo-count" aria-hidden="true">{PRODUCT_SECOND_PHOTO_IDS[p.id] ? "2 foto" : "Foto + detail"}</span>}
               </span>
             </button>
@@ -116,7 +115,7 @@ function Products({ items, cutouts = false, catalog = false, categoryAnchors = f
                   setActivePhoto(1);
                   setSelected(p);
                 }}>
-                  Lihat detail <span aria-hidden="true">→</span>
+                  Lihat detail
                 </button>
               )}
             </div>
@@ -208,7 +207,7 @@ function Products({ items, cutouts = false, catalog = false, categoryAnchors = f
                 rel="noopener noreferrer"
                 className="button pink-button"
               >
-                Pesan melalui ESB Order <Arrow />
+                Pesan melalui ESB Order
               </a>
             </div>
           </div>

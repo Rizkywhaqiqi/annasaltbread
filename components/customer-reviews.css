@@ -39,7 +39,7 @@
 }
 .customer-review { border-top: 1px solid #f19d9070; padding-top: 25px; min-width: 0; }
 .customer-review figure { display: flex; flex-direction: column; height: 100%; margin: 0; }
-.customer-review-stars { color: #f19d90; font-size: 18px; letter-spacing: .18em; }
+.customer-review-rating { color: #f19d90; font-size: 16px; font-weight: 700; letter-spacing: .02em; }
 .customer-review blockquote { margin: 24px 0 34px; flex: 1; }
 .customer-review blockquote p {
   color: #fef3ea;

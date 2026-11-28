@@ -4,7 +4,6 @@ import { BRAND } from "@/lib/content";
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useEffect } from "react";
-import { Arrow } from "@/components/icons";
 import BrandFlower from "@/components/brand-flower";
 import HeroVideo from "@/components/hero-video";
 import "./hero.css";
@@ -161,7 +160,7 @@ export default function Hero({ variant = "home", children }) {
         <p className="hero-bottom-note">Everyday moments.<br />A little better with Ana.</p>
         <div className="brand-actions">
           <Link href="/menu" className="button dark">
-            Lihat menu <Arrow />
+            Lihat menu
           </Link>
           <a
             href={BRAND.orderUrl}
@@ -169,7 +168,7 @@ export default function Hero({ variant = "home", children }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Pesan sekarang <Arrow />
+            Pesan sekarang
           </a>
         </div>
       </div>}

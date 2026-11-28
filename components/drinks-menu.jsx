@@ -78,7 +78,7 @@ function DrinkCards({ series }) {
             <button type="button" className="product-image" aria-label={`Lihat detail minuman ${item.name}`} onClick={(event) => open(item, event.currentTarget)}>
               <span className="bread-scroll-layer">
                 <DrinkPhoto item={item} />
-                <span className="menu-photo-hint" aria-hidden="true">Lihat detail →</span>
+                <span className="menu-photo-hint" aria-hidden="true">Lihat detail</span>
               </span>
             </button>
             <div className="product-caption">
@@ -86,7 +86,7 @@ function DrinkCards({ series }) {
               <h4>{item.name}</h4>
               <span className="product-price">{formatPrice(item.price)}</span>
               <button type="button" className="catalog-detail-link" onClick={(event) => open(item, event.currentTarget)}>
-                Lihat detail <span aria-hidden="true">→</span>
+                Lihat detail
               </button>
             </div>
           </article>

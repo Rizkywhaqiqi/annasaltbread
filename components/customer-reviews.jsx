@@ -1,5 +1,4 @@
 import { CUSTOMER_REVIEWS, CUSTOMER_REVIEWS_SOURCE } from "@/lib/customer-reviews";
-import { Arrow } from "@/components/icons";
 import "./customer-reviews.css";
 
 export default function CustomerReviews() {
@@ -16,7 +15,7 @@ export default function CustomerReviews() {
         <div className="customer-reviews-intro">
           <p>Cerita kecil dari pelanggan Ana Saltbread.</p>
           <a href={CUSTOMER_REVIEWS_SOURCE.url} className="text-link" target="_blank" rel="noopener noreferrer">
-            Lihat ulasan di Google Maps <Arrow />
+            Lihat ulasan di Google Maps
           </a>
         </div>
       </div>
@@ -24,8 +23,8 @@ export default function CustomerReviews() {
         {CUSTOMER_REVIEWS.map((review) => (
           <li key={review.name} className="customer-review">
             <figure>
-              <div className="customer-review-stars" role="img" aria-label={`${review.rating} dari 5 bintang`}>
-                <span aria-hidden="true">{"★".repeat(review.rating)}</span>
+              <div className="customer-review-rating" aria-label={`${review.rating} dari 5 bintang`}>
+                <span aria-hidden="true">{review.rating}/5</span>
               </div>
               <blockquote><p>“{review.quote}”</p></blockquote>
               <figcaption>

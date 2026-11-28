@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { BRAND } from "@/lib/content";
-import { Arrow } from "@/components/icons";
 export const metadata = {
   title: "Kontak — Ana Salt Bread",
   description: "Hubungi Ana Salt Bread untuk informasi menu dan pemesanan.",
@@ -25,7 +24,7 @@ export default function Page() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Pesan salt bread <Arrow />
+              Pesan salt bread
             </a>
             <a
               className="text-link"
@@ -33,7 +32,7 @@ export default function Page() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              WhatsApp {BRAND.phone} <Arrow />
+              WhatsApp {BRAND.phone}
             </a>
             <a
               className="text-link"
@@ -41,7 +40,7 @@ export default function Page() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              @anasaltbread <Arrow />
+              @anasaltbread
             </a>
           </div>
         </div>
@@ -60,19 +59,16 @@ export default function Page() {
           <span className="eyebrow">PEMESANAN</span>
           <h2>ESB Order</h2>
           <p>Pilih menu dan pesan online</p>
-          <Arrow />
         </a>
         <Link href="/kunjungi">
           <span className="eyebrow">LOKASI</span>
           <h2>Outlet Ana</h2>
           <p>5 cabang</p>
-          <Arrow />
         </Link>
         <a href={BRAND.whatsapp} target="_blank" rel="noopener noreferrer">
           <span className="eyebrow">WHATSAPP</span>
           <h2>WhatsApp Ana</h2>
           <p>{BRAND.phone}</p>
-          <Arrow />
         </a>
       </section>
     </>

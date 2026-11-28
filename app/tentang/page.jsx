@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Arrow } from "@/components/icons";
 import {
   BRAND_KEYWORDS,
   BRAND_SUPPORTING_LINE,
@@ -52,7 +51,7 @@ export default function Page() {
             @anasaltbread.
           </p>
           <Link href="/menu" className="text-link">
-            Lihat menu <Arrow />
+            Lihat menu
           </Link>
         </div>
       </section>
