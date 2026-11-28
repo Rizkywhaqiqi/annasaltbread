@@ -3,7 +3,7 @@
 import useBackgroundVideo from "@/lib/use-background-video";
 
 export default function EditorialVideo() {
-  const { videoRef, playing, toggle } = useBackgroundVideo({
+  const { videoRef } = useBackgroundVideo({
     src: "/video/ana.webm",
     poster: "/images/ana-assortment.webp",
   });
@@ -19,15 +19,6 @@ export default function EditorialVideo() {
         aria-hidden="true"
         tabIndex={-1}
       />
-      <button
-        type="button"
-        className="home-editorial-video-toggle"
-        aria-label={playing ? "Jeda video Ana" : "Putar video Ana"}
-        aria-pressed={playing}
-        onClick={toggle}
-      >
-        <span aria-hidden="true">{playing ? "Ⅱ" : "▶"}</span>
-      </button>
     </div>
   );
 }

@@ -22,21 +22,6 @@
   background: linear-gradient(180deg, #000b, #000d 55%, #000e);
   pointer-events: none;
 }
-.reviews-video-toggle {
-  position: absolute;
-  right: 7%;
-  bottom: 25px;
-  min-height: 44px;
-  padding: 10px 17px;
-  border: 1px solid #ffffff70;
-  border-radius: 999px;
-  background: #0005;
-  color: #fef3ea;
-  font: inherit;
-  font-size: 11px;
-  cursor: pointer;
-}
-.reviews-video-toggle:focus-visible { outline: 2px solid #f19d90; outline-offset: 4px; }
 .customer-reviews-heading {
   display: flex;
   justify-content: space-between;
@@ -97,7 +82,6 @@
 }
 @media (max-width: 600px) {
   .customer-reviews { padding-inline: 6%; padding-bottom: 100px; }
-  .reviews-video-toggle { right: 6%; bottom: 24px; }
   .customer-reviews .customer-reviews-note { padding-right: 0; }
   .customer-reviews h2 { font-size: clamp(38px, 9.8vw, 58px); }
   .customer-reviews-heading { margin-bottom: 30px; }

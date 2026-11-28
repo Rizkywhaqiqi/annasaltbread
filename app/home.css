@@ -462,37 +462,6 @@ html[data-motion="off"] .home-order-art > img:not(.brand-flower) {
   }
 }
 
-/* Accessible video playback toggle, without changing Ana's visual identity. */
-.home-editorial-video-toggle {
-  position: absolute;
-  z-index: 2;
-  right: 18px;
-  bottom: 18px;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  border-radius: 50%;
-  color: #fff;
-  background: rgba(0, 0, 0, 0.45);
-  cursor: pointer;
-  backdrop-filter: blur(8px);
-}
-.home-editorial-video-toggle:hover {
-  background: rgba(0, 0, 0, 0.7);
-}
-.home-editorial-video-toggle:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 3px;
-}
-@media (max-width: 720px) {
-  .home-editorial-video-toggle {
-    right: 14px;
-    bottom: 14px;
-  }
-}
 
 
 /* ANA — homepage editorial refresh. Original brand palette + font assets. */
