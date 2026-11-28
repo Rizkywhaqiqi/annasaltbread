@@ -1,8 +1,42 @@
 .customer-reviews {
+  position: relative;
+  isolation: isolate;
   padding: clamp(64px, 7vw, 110px) 7%;
-  background: #000;
+  background: #000 url('/images/ana-reviews-bg-poster.webp') center / cover;
   color: #fef3ea;
 }
+.reviews-background-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  pointer-events: none;
+}
+.customer-reviews::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, #000b, #000d 55%, #000e);
+  pointer-events: none;
+}
+.reviews-video-toggle {
+  position: absolute;
+  right: 7%;
+  bottom: 25px;
+  min-height: 44px;
+  padding: 10px 17px;
+  border: 1px solid #ffffff70;
+  border-radius: 999px;
+  background: #0005;
+  color: #fef3ea;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.reviews-video-toggle:focus-visible { outline: 2px solid #f19d90; outline-offset: 4px; }
 .customer-reviews-heading {
   display: flex;
   justify-content: space-between;
@@ -52,6 +86,7 @@
 .customer-review cite { color: #fef3ea; font-size: 14px; font-weight: 700; font-style: normal; }
 .customer-review figcaption > span { color: #fef3eab3; font-size: 12px; line-height: 1.5; }
 .customer-reviews .customer-reviews-note { color: #fef3eab3; margin-top: 34px; font-size: 11px; line-height: 1.6; }
+.customer-reviews .customer-reviews-note { padding-right: 140px; }
 .customer-reviews a:focus-visible,
 .customer-reviews-list:focus-visible { outline: 2px solid #f19d90; outline-offset: 6px; }
 @media (max-width: 900px) {
@@ -61,7 +96,9 @@
   .customer-reviews-list { gap: 22px; }
 }
 @media (max-width: 600px) {
-  .customer-reviews { padding-inline: 6%; }
+  .customer-reviews { padding-inline: 6%; padding-bottom: 100px; }
+  .reviews-video-toggle { right: 6%; bottom: 24px; }
+  .customer-reviews .customer-reviews-note { padding-right: 0; }
   .customer-reviews h2 { font-size: clamp(38px, 9.8vw, 58px); }
   .customer-reviews-heading { margin-bottom: 30px; }
   .customer-reviews-list {

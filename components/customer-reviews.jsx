@@ -1,9 +1,11 @@
 import { CUSTOMER_REVIEWS, CUSTOMER_REVIEWS_SOURCE } from "@/lib/customer-reviews";
+import ReviewsBackgroundVideo from "@/components/reviews-background-video";
 import "./customer-reviews.css";
 
 export default function CustomerReviews() {
   return (
     <section className="customer-reviews" aria-labelledby="customer-reviews-title">
+      <ReviewsBackgroundVideo />
       <div className="customer-reviews-heading">
         <div>
           <span className="eyebrow">ULASAN PELANGGAN</span>
