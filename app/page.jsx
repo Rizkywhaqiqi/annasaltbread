@@ -1,6 +1,6 @@
 import "./home.css";
 import { BRAND, DEFAULT_OUTLET, OUTLETS } from "@/lib/content";
-import Image from "next/image";
+import StoryFilm from "@/components/story-film";
 import BreadCutout from "@/components/bread-cutout";
 import OutletMap from "@/components/outlet-map";
 import InstagramGallery from "@/components/instagram-gallery";
@@ -52,28 +52,7 @@ export default function Page() {
           <BrandFlower className="editorial-flower" />
         </div>
       </section>
-      <section className="home-story" aria-labelledby="home-story-title">
-        <figure className="home-story-photo">
-          <Image
-            src="/images/ana-assortment.webp"
-            alt="Pilihan Ana Saltbread dengan topping cokelat, pistachio, keju, dan abon di atas nampan kayu"
-            width={1100}
-            height={1375}
-            sizes="(max-width: 760px) 100vw, 48vw"
-          />
-          <figcaption>Ana Saltbread</figcaption>
-        </figure>
-        <div className="home-story-copy" data-reveal>
-          <span className="eyebrow">TENTANG ANA SALTBREAD</span>
-          <h2 id="home-story-title">Roti hangat.<br /><em>Momen kecil.</em></h2>
-          <p>Ana dibuat dengan perhatian pada bahan dan proses panggang. Renyah di luar, lembut di dalam, dengan rasa mentega yang menemani momen kecilmu.</p>
-          <div className="home-story-details" aria-label="Karakter saltbread Ana">
-            <span>Crispy Outside</span>
-            <span>Buttery Inside</span>
-          </div>
-          <Link href="/tentang" className="button dark">Cerita Ana</Link>
-        </div>
-      </section>
+      <StoryFilm />
       <section className="profile-menu section brand-menu">
         <BrandFlower className="menu-flower" />
         <div className="profile-section-heading" data-reveal>
