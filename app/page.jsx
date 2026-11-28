@@ -5,8 +5,8 @@ import BreadCutout from "@/components/bread-cutout";
 import OutletMap from "@/components/outlet-map";
 import InstagramGallery from "@/components/instagram-gallery";
 import Link from "next/link";
-import Image from "next/image";
 import Hero from "@/components/hero";
+import CustomerReviews from "@/components/customer-reviews";
 import EditorialVideo from "@/components/editorial-video";
 import BrandFlower from "@/components/brand-flower";
 import { Arrow } from "@/components/icons";
@@ -86,43 +86,7 @@ export default function Page() {
         </div>
         <ProductGrid />
       </section>
-      <section
-        className="home-order-feature"
-        aria-labelledby="home-order-title"
-      >
-        <div className="home-order-copy" data-reveal>
-          <span className="eyebrow">TAKEAWAY & DELIVERY</span>
-          <h2 id="home-order-title" className="home-display-title">
-            <span>Ingin makan</span>
-            <span className="home-display-accent">salt bread?</span>
-          </h2>
-          <p>Lagi ingin yang renyah dan buttery? Pilih rasa favoritmu untuk dibawa pulang atau dipesan lewat ESB Order.</p>
-          <a
-            href={BRAND.orderUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="button pink-button"
-          >
-            Pesan salt bread
-          </a>
-        </div>
-        <div
-          className="home-order-art"
-          aria-hidden="true"
-          data-scroll-bread
-          data-bread-side="right"
-        >
-          <BrandFlower />
-          <Image
-            src="/graphics/cream-cutout.png"
-            alt=""
-            width={900}
-            height={600}
-            sizes="(max-width:720px) 90vw,50vw"
-          />
-          <span>ANA SALT BREAD</span>
-        </div>
-      </section>
+      <CustomerReviews />
       <section className="home-outlet" aria-labelledby="home-outlet-title">
         <div className="home-outlet-copy" data-reveal>
           <span className="eyebrow">KUNJUNGI ANA</span>
